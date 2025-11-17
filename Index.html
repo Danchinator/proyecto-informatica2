@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Correlatividades</title>
+    <link rel="stylesheet" type="text/css" href="./css/bootstrap.min.css">
+</head>
+<body background="./img/background.gif" style="background-repeat: no-repeat; background-size:cover ">
+    <div class="container" style="background-color: pink; height: 100px; margin-top: 75px; border-radius: 10px; display: flex;">
+        <h1 style="margin: auto;">Ingenieria Electrica</h1>   
+    </div>
+    
+    <div class="container-fluid">
+        <div class="row align-items-start" style="background-color: rgb(167, 198, 255); margin: 100px; border-radius: 10px;">
+            <div class="col-md-3 mb-3" style="background-color: pink; width: 18rem; border-radius: 10px; margin: auto; margin-top: 20px; text-align: center; padding: 20px;">
+                <h5 style="margin-top: 10px;">Primer año</h5>
+                <button id="materia1" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;">Análisis Matemático I</button>
+                <button id="materia2" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;">Algebra y Geometría Analítica</button>
+                <button id="materia3" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;">Ingeniería y Sociedad</button>
+                <button id="materia4" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;">Sistemas de Representación</button>
+                <button id="materia5" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;">Física I</button>
+                <button id="materia6" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;">Química General</button>
+                <button id="materia7" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;">Integración Eléctrica I (Integradora)</button>
+                <button id="materia8" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;">Fundamentos de Informatica</button> 
+            </div>
+            
+            <div class="col-md-3 mb-3" style="background-color: pink; width: 18rem; border-radius: 10px; margin: auto; margin-top: 20px; text-align: center; padding: 20px;">
+                <h5 style="margin-top: 10px;">Segundo año</h5>
+                <button id="materia9" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Física II</button>
+                <button id="materia10" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Probabilidad y Estádistica</button>
+                <button id="materia11" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Electrotécnia I</button>
+                <button id="materia12" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Estabilidad</button>
+                <button id="materia13" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Mecanica tecnica</button>
+                <button id="materia14" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Integración Eléctrica II (Integradora)</button>
+                <button id="materia15" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;">Inglés I</button>
+                <button id="materia16" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Análisis Matemático II</button>
+                <button id="materia17" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Cálculo Númerico</button> 
+            </div>
+
+            <div class="col-md-3 mb-3" style="background-color: pink; width: 18rem; border-radius: 10px; margin: auto; margin-top: 20px; text-align: center; padding: 20px;">
+                <h5 style="margin-top: 10px;">Tercer año</h5>
+                <button id="materia18" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Tecnologia y Ensayo de los Mat. Eléctricos</button>
+                <button id="materia19" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Instrumentos y Mediciones Eléctricas</button>
+                <button id="materia20" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Teoría de los Campos</button>
+                <button id="materia21" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Física III</button>
+                <button id="materia22" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Máquinas Eléctricas I (Integradora)</button>
+                <button id="materia23" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Electrotécnia II</button>
+                <button id="materia24" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Termodinámica</button>
+                <button id="materia25" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Fundamentos para el Analisís de las Señales</button>
+                <button id="materia26" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Taller Interdiciplinario</button>
+            </div>
+
+            <div class="col-md-3 mb-3" style="background-color: pink; width: 18rem; border-radius: 10px; margin: auto; margin-top: 20px; text-align: center; padding: 20px;">
+                <h5 style="margin-top: 10px;">Cuarto año</h5>
+                <button id="materia27" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;">Inglés II</button>
+                <button id="materia28" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;">Economía</button>
+                <button id="materia29" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Electrónica I</button>
+                <button id="materia30" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Máquinas Eléctricas II</button>
+                <button id="materia31" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Seguridad, Riesgo Eléctrico y Medio Ambiente</button>
+                <button id="materia32" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Instalaciones Eléctricas y Luminotecnia (Integradora)</button>
+                <button id="materia33" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Control Automático</button>
+                <button id="materia34" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Maq. Térmicas, Hidráulicas y Fluidos</button>
+                <button id="materia35" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;">Legislación</button>
+            </div>
+
+            <div class="col-md-3 mb-3" style="background-color: pink; width: 18rem; border-radius: 10px; margin: auto; margin-top: 20px; text-align: center; padding: 20px;">
+                <h5 style="margin-top: 10px;">Quinto año</h5>
+                <button id="materia36" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Electrónica II</button>
+                <button id="materia37" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Gen. Trans. Y Dist. de la Energía Eléctrica</button>
+                <button id="materia38" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Sistemas de Potencia</button>
+                <button id="materia39" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Accionamientos y Controles Eléctricos</button>
+                <button id="materia40" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Organización y Administración de Empresas</button>
+                <button id="materia41" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Proyecto Final (Integradora)</button>
+            </div>
+
+            <div class="col-md-3 mb-3" style="background-color: pink; width: 18rem; border-radius: 10px; margin: auto; margin-top: 20px; text-align: center; padding: 20px;">
+                <h5 style="margin-top: 10px;">Extras</h5>
+                <button id="materia42" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Electrónica Aplicada</button>
+                <button id="materia43" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Tecnología Mecánica</button>
+                <button id="materia44" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;" disabled>Instrumentación</button>
+                <button id="materia45" class="btn btn-secondary w-100" style="margin: auto; margin-top: 5px;">Practica Profesional Supervisada</button>
+            </div>
+        </div>        
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="./js/bootstrap.min.js"></script>
+    <script>
+        const correlativas = {
+            9:  [1, 5],
+            10: [1, 2],
+            11: [1, 2, 5],
+            12: [1, 2, 5],
+            13: [1, 5],
+            14: [1, 5, 7],
+            16: [1, 2],
+            17: [1, 2, 5, 8],
+            18: [6, 9],
+            19: [10, 11],
+            20: [9, 16],
+            21: [9, 16],
+            22: [9, 11, 16, 17],
+            23: [9, 11, 16],
+            24: [9, 16],
+            25: [16, 17],
+            26: [9, 11, 16, 17],
+            29: [11],
+            30: [18, 19, 20, 22, 23],
+            31: [6, 11, 18, 20],
+            32: [18, 22, 23],
+            33: [23, 25],
+            34: [12, 13, 24],
+            36: [23, 29],
+            37: [21, 30, 34],
+            38: [30, 33],
+            39: [29, 30, 33],
+            40: [28, 35],
+            41: [28, 30, 32, 33],
+            42: [28],
+            43: [13, 33],
+            44: [32, 33],
+        };
+
+        function marcar(boton) {
+            boton.classList.remove("btn-secondary");
+            boton.classList.add("btn-success");
+            boton.textContent = boton.textContent.replace(" ✅", "") + " ✅";
+        }
+
+        function desmarcar(boton) {
+            boton.classList.remove("btn-success");
+            boton.classList.add("btn-secondary");
+            boton.textContent = boton.textContent.replace(" ✅", "");
+        }
+
+        function aprobar(id) {
+            const boton = document.getElementById(id);
+            marcar(boton);
+            localStorage.setItem(id, "aprobada");
+            verificarCorrelativas();
+        }
+
+        function desmarcarMateria(id) {
+            const boton = document.getElementById(id);
+            desmarcar(boton);
+            localStorage.removeItem(id);
+            verificarCorrelativas();
+        }
+
+        function verificarCorrelativas() {
+
+            for (let i = 1; i <= 45; i++) {
+                const boton = document.getElementById("materia" + i);
+                if (!boton) continue;
+
+                boton.disabled = false;
+
+                if (localStorage.getItem("materia" + i) === "aprobada") {
+                    marcar(boton);
+                } else {
+                    desmarcar(boton);
+                }
+            }
+
+            for (const materia in correlativas) {
+
+                const requisitos = correlativas[materia];
+                const cumple = requisitos.every(
+                    r => localStorage.getItem("materia" + r) === "aprobada"
+                );
+
+                const boton = document.getElementById("materia" + materia);
+
+                if (!cumple) {
+                    boton.disabled = true;
+                }
+            }
+        }
+
+        for (let i = 1; i <= 45; i++) {
+            const id = "materia" + i;
+            const boton = document.getElementById(id);
+            if (!boton) continue;
+
+            boton.addEventListener("click", () => aprobar(id));
+            boton.addEventListener("dblclick", () => desmarcarMateria(id));
+        }
+
+        window.onload = verificarCorrelativas;
+    </script>
+
+</body>
+</html>
